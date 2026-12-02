@@ -1,0 +1,26 @@
+first = input("Student first name: ")
+last = input("Student last name: ")
+section = input("Section: ")
+event = input("Event name: ")
+year = input("Event year: ")
+month = input("Event month: ")
+day = input("Event day: ")
+
+full_name = first.strip().title() + " " + last.strip().title()
+full_upper = full_name.upper()
+section_upper = section.strip().upper()
+event_clean = event.strip().title()
+
+month_name = datetime.strptime(month, "%m").strftime("%B")
+formatted_date = f"{month_name} {day}, {year}"
+
+print("\nStudent Event Registration Summary")
+print("Name:", full_name)
+print("Name Code:", full_upper)
+print("Section:", section_upper)
+print("Event:", event_clean)
+print("Event Date:", formatted_date)
+print("Language Used: Python")
+print("String Feature Used: strip(), title(), upper()")
+print("Date/Time Feature Used: datetime")
+print("\nRegistration record created successfully")
